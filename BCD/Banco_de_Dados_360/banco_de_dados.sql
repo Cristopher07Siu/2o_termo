@@ -1,7 +1,8 @@
--- Active: 1795611473868@@127.0.0.1@3308@bancodedados360
+-- Active: 1794917537243@@127.0.0.1@3308@bancodedados360
 DROP DATABASE IF EXISTS BancoDeDados360;
 CREATE DATABASE BancoDeDados360;
 USE BancoDeDados360;
+
 
 
 CREATE TABLE aluno (
@@ -194,7 +195,7 @@ DELETE FROM matricula WHERE id_turma = 10;
 DELETE FROM turma WHERE id_turma = 10;
 
 DELETE FROM aluno 
-WHERE id_aluno = 4;
+WHERE id_aluno = 2;
 
 SELECT 
     m.id_matricula,

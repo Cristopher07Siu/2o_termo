@@ -1,17 +1,7 @@
 [
   {
-    "nome": "chave",
-    "quantidade": 20,
-    "custoUnitario": 20
-  },
-  {
-    "nome": "porca",
+    "nome": "laje",
     "quantidade": 3,
-    "custoUnitario": 18
-  },
-  {
-    "nome": "macaquinho",
-    "quantidade": 2,
-    "custoUnitario": 249
+    "custoUnitario": 20
   }
 ]
